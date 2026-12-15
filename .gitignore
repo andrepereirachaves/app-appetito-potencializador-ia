@@ -1,0 +1,21 @@
+# Python .gitignore for potencializador_ia project
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.env
+.env*
+.env.example
+.env
+venv/
+ENV/
+build/
+*.egg-info/
+.dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+.DS_Store
+.ipynb_checkpoints/
